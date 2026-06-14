@@ -1,0 +1,21 @@
+crawler:
+  # Поддерживаемые форматы документов
+  allowed_docs: [".docx", ".xlsx", ".pdf"]
+
+  # Поддерживаемые архивы
+  allowed_archives: [".zip"]
+
+  # Максимальный размер одного файла (MB)
+  max_file_size_mb: 20
+
+  # Максимальное количество символов, сохраняемых из документа
+  max_text_chars: 1000000
+
+  # Защита от zip bomb — ограничение суммарного размера распаковки архива
+  max_total_unpacked_mb: 100
+
+output:
+  csv_path: "out/crawl.csv"
+
+sqlite:
+  db_path: "out/fti.sqlite"
